@@ -1,2 +1,2 @@
 Welcome to the WB_Repository wiki!
-![image](/pitch_image/before_security.png)
+![image](https://github.com/wanbaep/WB_Repository/tree/master/pitch_images/before_security.png)
